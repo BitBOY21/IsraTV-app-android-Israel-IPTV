@@ -1,6 +1,6 @@
 <div align="center">
   <h1>
-    <img src="screenshots/icon_channels.png" alt="IsraTV Logo" width="60" height="60" valign="middle">
+    <img src="screenshots/icon_channels.png" alt="IsraTV Logo" width="60" valign="middle">
     IsraTV
   </h1>
   <p align="center">
@@ -12,19 +12,23 @@
 </div>
 
 ## ✨ Key Features
-* **Modern UI:** High-performance interface built with Jetpack Compose.
-* **Favorites:** Save channels to a personal list via local Room DB.
-* **Picture-in-Picture (PiP):** Watch in a floating window while using other apps.
-* **Background Audio / Audio-Only:** Seamless continuous listening with dedicated background audio playback.
-* **Smart Search:** Find channels instantly by name.
-* **Advanced Player:** Optimized HLS streaming powered by ExoPlayer.
-* **In-Player Channel Bar:** Switch channels seamlessly without leaving the live playback screen.
-* **Auto-Updates:** Automatically checks for and installs new versions within the app.
+* **Multi-View Mode:** Watch up to 4 live TV channels simultaneously with flexible landscape and portrait layouts.
+* **Preset Favorites:** Save and quickly restore your favorite multi-view channel combinations.
+* **Picture-in-Picture (PiP):** Keep watching live TV in a floating window while using other apps.
+* **Tablet Support:** Enjoy an optimized viewing experience on larger screens and tablets.
+* **Background Audio:** Continue listening to live broadcasts while using other apps.
+* **In-Player Channel Bar:** Switch between channels without leaving the live player.
+* **Auto-Updates:** Get notified when a new version of the app is available.
+* **Modern UI:** Clean, responsive interface built with Jetpack Compose.
 
 ## 📱 Screenshots
-| Channel List | Video Player |
+| Channel List | Favorites |
 | :---: | :---: |
-| ![Channel List](screenshots/Channel_List.jpeg) | ![Video Player](screenshots/Video_Player.jpeg) |
+| ![Channel List](screenshots/Channel_List.png) | ![Favorites](screenshots/Favorites.png) |
+
+| Multi-View | Video Player |
+| :---: | :---: |
+| ![Multi-View](screenshots/Multi_View.png) | ![Video Player](screenshots/Video_Player.png) |
 
 ## 📥 Installation
 Download the latest installation file (APK) directly from the [Releases](https://github.com/BitBOY21/IsraTV-app-android-Israel-IPTV/releases) section.
