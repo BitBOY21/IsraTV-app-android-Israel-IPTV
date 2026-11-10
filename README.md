@@ -13,6 +13,7 @@
 
 ## ✨ Key Features
 * **Multi-View Mode:** Watch up to 4 live TV channels simultaneously with flexible landscape and portrait layouts.
+* **Android TV Support:** Fully optimized for smart TVs, streamers, and remote controls.
 * **Preset Favorites:** Save and quickly restore your favorite multi-view channel combinations.
 * **Picture-in-Picture (PiP):** Keep watching live TV in a floating window while using other apps.
 * **Tablet Support:** Enjoy an optimized viewing experience on larger screens and tablets.
@@ -29,6 +30,10 @@
 | Multi-View | Video Player |
 | :---: | :---: |
 | ![Multi-View](screenshots/Multi_View.png) | ![Video Player](screenshots/Video_Player.png) |
+
+| TV Home Screen |
+| :---: |
+| ![Home-Screen](screenshots/Home_Screen_Android_TV.png) |
 
 ## 📥 Installation
 Download the latest installation file (APK) directly from the [Releases](https://github.com/BitBOY21/IsraTV-app-android-Israel-IPTV/releases) section.
