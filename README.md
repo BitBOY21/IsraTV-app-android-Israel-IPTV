@@ -7,8 +7,20 @@
     A modern Android application for streaming Israeli TV channels in real-time.<br>
   </p>
   
-[![Telegram](https://img.shields.io/badge/Join-Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white)](https://t.me/IsraTVApp)
-[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat&logo=github&logoColor=white)](https://github.com/sponsors/BitBOY21)
+<p align="center">
+  <a href="https://t.me/IsraTVApp">
+    <img src="https://img.shields.io/badge/Join-Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="https://github.com/sponsors/BitBOY21">
+    <img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat&logo=github&logoColor=white" alt="Sponsor">
+  </a>
+  <a href="https://paypal.me/TomerRosenberg21">
+    <img src="https://img.shields.io/badge/Donate-PayPal-00457C?style=flat&logo=paypal&logoColor=white" alt="PayPal">
+  </a>
+  <a href="https://www.bitpay.co.il/app/me/656BB9C5-18FE-BBCD-2EE4-19609DEA6193EBC1">
+    <img src="https://img.shields.io/badge/Donate-Bit-00B1B0?style=flat" alt="Bit">
+  </a>
+</p>
 </div>
 
 ## ✨ Key Features
@@ -54,8 +66,10 @@ The app ensures a reliable viewing experience through a triple-layered system:
 
 ## ☕ Support the Project
 IsraTV is a free and open-source project. If you enjoy using the app and want to support ongoing development:
-* **GitHub Sponsors:** [Sponsor via GitHub](https://github.com/sponsors/BitBOY21)
-* **Telegram:** [Support via Telegram Channel](https://t.me/IsraTVApp)
+- **PayPal:** [Donate via PayPal](https://paypal.me/TomerRosenberg21)
+- **Bit (Israel):** [Donate via Bit](https://www.bitpay.co.il/app/me/656BB9C5-18FE-BBCD-2EE4-19609DEA6193EBC1)
+- **GitHub Sponsors:** [Sponsor via GitHub](https://github.com/sponsors/BitBOY21)
+- **Telegram:** [Support via Telegram Channel](https://t.me/IsraTVApp)
 
 ## ⚠️ Legal Disclaimer
 * **Educational Purposes Only:** Developed for learning Android development and video playback integration.
