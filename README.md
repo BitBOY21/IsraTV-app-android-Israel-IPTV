@@ -8,18 +8,10 @@
   </p>
   
 <p align="center">
-  <a href="https://t.me/IsraTVApp">
-    <img src="https://img.shields.io/badge/Join-Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-  <a href="https://github.com/sponsors/BitBOY21">
-    <img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat&logo=github&logoColor=white" alt="Sponsor">
-  </a>
-  <a href="https://paypal.me/TomerRosenberg21">
-    <img src="https://img.shields.io/badge/Donate-PayPal-00457C?style=flat&logo=paypal&logoColor=white" alt="PayPal">
-  </a>
-  <a href="https://www.bitpay.co.il/app/me/656BB9C5-18FE-BBCD-2EE4-19609DEA6193EBC1">
-    <img src="https://img.shields.io/badge/Donate-Bit-00B1B0?style=flat" alt="Bit">
-  </a>
+  <a href="https://t.me/IsraTVApp"><img src="https://img.shields.io/badge/Join-Telegram-2CA5E0?style=flat&logo=telegram&logoColor=white" alt="Telegram"></a>
+  <a href="https://github.com/sponsors/BitBOY21"><img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?style=flat&logo=github&logoColor=white" alt="Sponsor"></a>
+  <a href="https://paypal.me/TomerRosenberg21"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?style=flat&logo=paypal&logoColor=white" alt="PayPal"></a>
+  <a href="https://www.bitpay.co.il/app/me/656BB9C5-18FE-BBCD-2EE4-19609DEA6193EBC1"><img src="https://img.shields.io/badge/Donate-Bit-00B1B0?style=flat" alt="Bit"></a>
 </p>
 </div>
 
