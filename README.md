@@ -15,7 +15,7 @@
 </p>
 </div>
 
-## ✨ Key Features
+## ⚡ Key Features
 * **Multi-View Mode:** Watch up to 4 live TV channels simultaneously with flexible landscape and portrait layouts.
 * **Android TV Support:** Fully optimized for smart TVs, streamers, and remote controls.
 * **Preset Favorites:** Save and quickly restore your favorite multi-view channel combinations.
@@ -23,21 +23,22 @@
 * **Tablet Support:** Enjoy an optimized viewing experience on larger screens and tablets.
 * **Background Audio:** Continue listening to live broadcasts while using other apps.
 * **In-Player Channel Bar:** Switch between channels without leaving the live player.
+* **Dark Mode:** Automatic system-based dark theme on phones and tablets, with a manual toggle on Android TV.
 * **Auto-Updates:** Get notified when a new version of the app is available.
 * **Modern UI:** Clean, responsive interface built with Jetpack Compose.
 
 ## 📱 Screenshots
-| Channel List | Favorites |
+| Home Screen | Dark Mode |
 | :---: | :---: |
-| ![Channel List](screenshots/Channel_List.png) | ![Favorites](screenshots/Favorites.png) |
+| [screenshots/Home_Screen.png] | [screenshots/Dark_Mode.png] |
 
 | Multi-View | Video Player |
 | :---: | :---: |
-| ![Multi-View](screenshots/Multi_View.png) | ![Video Player](screenshots/Video_Player.png) |
+| [screenshots/Multi_View.png] | [screenshots/Video_Player.png] |
 
 | TV Home Screen |
 | :---: |
-| ![Home-Screen](screenshots/Home_Screen_Android_TV.png) |
+| [screenshots/Home_Screen_Android_TV.png] |
 
 ## 📥 Installation
 Download the latest installation file (APK) directly from the [Releases](https://github.com/BitBOY21/IsraTV-app-android-Israel-IPTV/releases) section.
