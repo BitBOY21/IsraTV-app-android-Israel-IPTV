@@ -30,15 +30,15 @@
 ## 📱 Screenshots
 | Home Screen | Dark Mode |
 | :---: | :---: |
-| [screenshots/Home_Screen.png] | [screenshots/Dark_Mode.png] |
+| ![Home Screen](screenshots/Home_Screen.png) | ![Dark Mode](screenshots/Dark_Mode.png) |
 
 | Multi-View | Video Player |
 | :---: | :---: |
-| [screenshots/Multi_View.png] | [screenshots/Video_Player.png] |
+| ![Multi-View](screenshots/Multi_View.png) | ![Video-Player](screenshots/Video_Player.png) |
 
 | TV Home Screen |
 | :---: |
-| [screenshots/Home_Screen_Android_TV.png] |
+| ![Home Screen Android TV](screenshots/Home_Screen_Android_TV.png) |
 
 ## 📥 Installation
 Download the latest installation file (APK) directly from the [Releases](https://github.com/BitBOY21/IsraTV-app-android-Israel-IPTV/releases) section.
