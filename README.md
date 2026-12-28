@@ -16,16 +16,16 @@
 </div>
 
 ## ⚡ Key Features
-* **Multi-View Mode:** Watch up to 4 live TV channels simultaneously with flexible landscape and portrait layouts.
-* **Android TV Support:** Fully optimized for smart TVs, streamers, and remote controls.
-* **Preset Favorites:** Save and quickly restore your favorite multi-view channel combinations.
-* **Picture-in-Picture (PiP):** Keep watching live TV in a floating window while using other apps.
-* **Tablet Support:** Enjoy an optimized viewing experience on larger screens and tablets.
-* **Background Audio:** Continue listening to live broadcasts while using other apps.
-* **In-Player Channel Bar:** Switch between channels without leaving the live player.
-* **Dark Mode:** Automatic system-based dark theme on phones and tablets, with a manual toggle on Android TV.
-* **Auto-Updates:** Get notified when a new version of the app is available.
-* **Modern UI:** Clean, responsive interface built with Jetpack Compose.
+- **Multi-View Mode:** Watch up to 4 live TV channels simultaneously with flexible landscape and portrait layouts.
+- **Android TV Support:** Fully optimized for smart TVs, streamers, and remote controls.
+- **Preset Favorites:** Save and quickly restore your favorite multi-view channel combinations.
+- **Picture-in-Picture (PiP):** Keep watching live TV in a floating window while using other apps.
+- **Tablet Support:** Enjoy an optimized viewing experience on larger screens and tablets.
+- **Background Audio:** Continue listening to live broadcasts while using other apps.
+- **In-Player Channel Bar:** Switch between channels without leaving the live player.
+- **Dark Mode:** Automatic system-based dark theme on phones and tablets, with a manual toggle on Android TV.
+- **Auto-Updates:** Get notified when a new version of the app is available.
+- **Modern UI:** Clean, responsive interface built with Jetpack Compose.
 
 ## 📱 Screenshots
 | Home Screen | Dark Mode |
@@ -45,17 +45,17 @@ Download the latest installation file (APK) directly from the [Releases](https:/
 
 ## 💬 Community & Updates
 Join our official Telegram channel for updates, releases, and support:
-* 🚀 **Release Announcements:** Instant notifications and direct APK downloads.
-* 🛠 **Bug Reports:** Quick reporting for broken streams or player issues.
-* 💡 **Feature Requests:** Suggest new channels and UI improvements.
+- 🚀 **Release Announcements:** Instant notifications and direct APK downloads.
+- 🛠 **Bug Reports:** Quick reporting for broken streams or player issues.
+- 💡 **Feature Requests:** Suggest new channels and UI improvements.
 
 👉 **[Join the Telegram Community (t.me/IsraTVApp)](https://t.me/IsraTVApp)**
 
 ## 🔄 Content & Updates
 The app ensures a reliable viewing experience through a triple-layered system:
-* **In-App Updates:** Checks for the latest version on startup and offers a seamless update flow.
-* **Smart Sync:** Combines a built-in channel list with automatic cloud updates for stream links.
-* **Live Maintenance:** Remote management of stream URLs to fix broken links in real-time.
+- **In-App Updates:** Checks for the latest version on startup and offers a seamless update flow.
+- **Smart Sync:** Combines a built-in channel list with automatic cloud updates for stream links.
+- **Live Maintenance:** Remote management of stream URLs to fix broken links in real-time.
 
 ## ☕ Support the Project
 IsraTV is a free and open-source project. If you enjoy using the app and want to support ongoing development:
@@ -65,6 +65,6 @@ IsraTV is a free and open-source project. If you enjoy using the app and want to
 - **Telegram:** [Support via Telegram Channel](https://t.me/IsraTVApp)
 
 ## ⚠️ Legal Disclaimer
-* **Educational Purposes Only:** Developed for learning Android development and video playback integration.
-* **Copyright:** The developer does not own broadcast rights. The app is a player only for publicly available streams.
-* **Responsibility:** The app does not host content and is not responsible for the legality or maintenance of third-party sources.
+- **Educational Purposes Only:** Developed for learning Android development and video playback integration.
+- **Copyright:** The developer does not own broadcast rights. The app is a player only for publicly available streams.
+- **Responsibility:** The app does not host content and is not responsible for the legality or maintenance of third-party sources.
